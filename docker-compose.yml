@@ -1,0 +1,6 @@
+services:
+  crawler-dw:
+    build: .
+    command: ["--max-pages", "3", "--export-parquet"]
+    volumes:
+      - ./data:/app/data
